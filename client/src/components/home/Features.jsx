@@ -1,5 +1,6 @@
 import React from 'react'
-import { ZapIcon} from 'lucide-react'
+import { ZapIcon } from 'lucide-react'
+import Title from './Title';
 
 const Features = () => {
     const [isHover, setIsHover] = React.useState(false);
@@ -8,9 +9,15 @@ const Features = () => {
         <div id='features' className='flex flex-col items-center my-10 scroll-mt-12'>
 
             <div className="flex items-center gap-2 text-sm text-green-800 bg-green-400/10 border border-green-200 rounded-full px-6 py-1.5">
-                <ZapIcon width={14}/>
+                <ZapIcon width={14} />
                 <span>Simple Process</span>
             </div>
+
+            <Title
+                title="Build your resume"
+                description="Turn your experience into an interview-ready resume in minutes with smart AI writing suggestions and clean, recruiter-approved templates."
+            />
+
 
             <div className="flex flex-col md:flex-row items-center justify-center">
                 <img className="max-w-2xl w-full xl:-ml-32" src="https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/features/group-image-1.png" alt="" />
